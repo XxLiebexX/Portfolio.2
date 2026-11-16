@@ -53,6 +53,7 @@ Designed with an authentic technical HUD spatial aesthetic inspired by aerospace
 
 | Project | Domain | Key Architecture / Highlights | Links |
 | :--- | :--- | :--- | :---: |
+| **Sentri** | AI Security & SLMs | • **70–80% API cost cut** via local LoRA Qwen 1.5B + Gemini Flash escalation<br />• AST static security analysis with Semgrep<br />• Multi-language diff parsing & automated GitHub PR bot | [Repo](https://github.com/XxLiebexX/sentri) |
 | **Customer Churn Predictor** | Machine Learning | • **87% ROC-AUC** ensemble pipeline<br />• End-to-end data processing & feature engineering<br />• Low-latency FastAPI real-time scoring endpoint | [Repo](https://github.com/XxLiebexX/customer-churn-predictor) |
 | **Quantum Key Distribution (QKD) Simulator** | Quantum Cryptography | • Simulated **BB84, B92, & Decoy-State** protocols via Qiskit<br />• QBER calculation & Shannon mutual information modeling<br />• Eavesdropping (Eve intercept-resend) detection | [Repo](https://github.com/XxLiebexX/QKD) • [Demo](https://qbit-secure-5.vercel.app/) |
 | **Signal Real-Time Messenger** | Full-Stack Systems | • Full-duplex WebSocket communication engine (`<15ms` latency)<br />• Normalized 7-table schema with indexed fast lookups<br />• 20+ backend REST & WebSocket endpoints | [Repo](https://github.com/XxLiebexX/signal-clone) • [Demo](https://signal-clone-by1nvehln-yuv21998-gmailcoms-projects.vercel.app/) |

@@ -94,6 +94,9 @@ export default function Hero() {
           {/* Quick Metrics Tag */}
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <div className="px-2.5 py-1 rounded bg-surface border border-border-subtle text-[11px] font-mono text-foreground-secondary">
+              <strong className="text-foreground">70–80%</strong> API COST CUT (SENTRI)
+            </div>
+            <div className="px-2.5 py-1 rounded bg-surface border border-border-subtle text-[11px] font-mono text-foreground-secondary">
               <strong className="text-foreground">87%</strong> ROC-AUC ML MODEL
             </div>
             <div className="px-2.5 py-1 rounded bg-surface border border-border-subtle text-[11px] font-mono text-foreground-secondary">
@@ -165,9 +168,9 @@ export default function Hero() {
           <span className="text-border">•</span>
           <span>QUANTUM CRYPTOGRAPHY</span>
           <span className="text-border">•</span>
-          <span>WEBSOCKET REAL-TIME</span>
+          <span>AI AGENTS &amp; SLMS</span>
           <span className="text-border">•</span>
-          <span>IBM QISKIT</span>
+          <span>WEBSOCKET REAL-TIME</span>
           <span className="text-border">•</span>
           <span>FASTAPI &amp; NEXT.JS</span>
         </div>

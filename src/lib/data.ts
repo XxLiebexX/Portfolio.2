@@ -56,11 +56,11 @@ export const PORTFOLIO_DATA = {
       color: "from-cyan-500/20 to-blue-600/20 border-cyan-500/30",
       skills: [
         { name: "Python" },
+        { name: "PyTorch & PEFT (LoRA)" },
+        { name: "SLM Fine-Tuning" },
         { name: "Scikit-learn" },
         { name: "Pandas & NumPy" },
-        { name: "Matplotlib & Seaborn" },
-        { name: "Generative AI" },
-        { name: "LLM APIs & Prompting" },
+        { name: "Generative AI & LLM APIs" },
         { name: "RAG Pipelines" },
         { name: "LangGraph" },
       ],
@@ -109,6 +109,28 @@ export const PORTFOLIO_DATA = {
   ] as SkillCategory[],
 
   projects: [
+    {
+      id: "sentri",
+      title: "Sentri — Hybrid AI Code Review & Security Agent",
+      category: "AI Security / DevSecOps & Systems",
+      badge: "70–80% API Cost Cut",
+      description:
+        "Intelligent, cost-effective code review and security agent utilizing a 'cheap filter, expensive escalation' architecture: running a fine-tuned local SLM (Qwen 1.5B via LoRA) for instant checks and escalating ambiguous diffs to Gemini Flash.",
+      highlights: [
+        "Fine-tuned Qwen2.5-Coder-1.5B with LoRA/PEFT on BigVul security dataset with token-level confidence gating.",
+        "Built hybrid escalation router eliminating 70–80% cloud LLM API costs while enforcing Semgrep AST security rules.",
+        "Engineered multi-language diff parser, automated GitHub PR webhook bot, and Dockerized FastAPI dashboard.",
+      ],
+      tech: ["Python", "FastAPI", "PyTorch / PEFT", "Qwen2.5-Coder", "Google Gemini API", "Semgrep", "Docker"],
+      metrics: [
+        { label: "API Cost Cut", value: "70–80%" },
+        { label: "Local Model", value: "Qwen 1.5B LoRA" },
+        { label: "Confidence Gate", value: "≥ 0.98" },
+        { label: "Unit Tests", value: "25 Passing" },
+      ],
+      githubUrl: "https://github.com/XxLiebexX/sentri",
+      featured: true,
+    },
     {
       id: "customer-churn",
       title: "Customer Churn Prediction Engine",

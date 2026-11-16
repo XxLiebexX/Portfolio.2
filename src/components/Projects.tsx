@@ -6,6 +6,12 @@ import { ArrowRight, ExternalLink, Github, Zap } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/lib/data";
 
 const projectPipelines: Record<string, string[]> = {
+  "sentri": [
+    "SEMGREP STATIC AUDIT",
+    "LOCAL QWEN 1.5B (LoRA)",
+    "CONFIDENCE GATE (≥0.98)",
+    "GEMINI FLASH ESCALATION",
+  ],
   "customer-churn": [
     "DATA INGESTION",
     "FEATURE ENGINEERING",
